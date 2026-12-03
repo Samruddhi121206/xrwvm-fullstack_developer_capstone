@@ -15,8 +15,7 @@ const Dealers = () => {
   let dealer_url_by_state = "/djangoapp/get_dealers/";
  
   const filterDealers = async (state) => {
-    dealer_url_by_state = dealer_url_by_state+state;
-    const res = await fetch(dealer_url_by_state, {
+    const res = await fetch(dealer_url_by_state+state, {
       method: "GET"
     });
     const retobj = await res.json();
@@ -88,7 +87,7 @@ return(
           }
         </tr>
       ))}
-     </table>;
+     </table>
   </div>
 )
 }
